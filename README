@@ -1,5 +1,7 @@
 This is a training project for me.
 
+For now UI tests are broken due to new changes, they should be adapted
+
 Key things you can do here:
 
 --== Playwright ==--
@@ -20,6 +22,7 @@ API tests are stored: src/tests/api/*
 Tests are stored: src/tests/k6_performance/*.spec.ts
 
 For Grafana/Influxdb report, you need to launch:
+  $open -a Docker
   $docker-compose -f docker-compose.yml up -d
 
 To launch K6 test and write result to db run script from terminal under k6_performance folder:

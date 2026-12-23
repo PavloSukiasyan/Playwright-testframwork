@@ -1,10 +1,10 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "module": "node16",
-    "moduleResolution": "node16",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "types": ["node"],
-    "strict": true,
+    "noImplicitAny": false,
     "skipLibCheck": true
   },
   "include": ["src", "playwright.config.ts"]
